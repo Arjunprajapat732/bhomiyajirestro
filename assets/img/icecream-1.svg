@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Ice cream placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#fff7ed"/>
+    </linearGradient>
+    <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f59e0b"/>
+      <stop offset="1" stop-color="#c81e1e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="260" cy="610" r="250" fill="#f59e0b" opacity=".14"/>
+  <circle cx="980" cy="220" r="220" fill="#c81e1e" opacity=".10"/>
+  <rect x="120" y="160" width="960" height="520" rx="42" fill="#fff" stroke="#e5e7eb"/>
+  <g transform="translate(210,225)">
+    <circle cx="90" cy="90" r="78" fill="#c81e1e" opacity=".12"/>
+    <circle cx="90" cy="78" r="58" fill="#ffffff" stroke="#f59e0b" stroke-width="8"/>
+    <path d="M90 140l-58 150h116L90 140z" fill="url(#cone)"/>
+    <path d="M44 218h92" stroke="#fff" stroke-width="10" opacity=".8"/>
+    <path d="M56 252h68" stroke="#fff" stroke-width="10" opacity=".7"/>
+  </g>
+  <text x="420" y="295" font-family="Poppins, Arial, sans-serif" font-size="54" font-weight="800" fill="#111827">Ice Cream Photo</text>
+  <text x="420" y="355" font-family="Poppins, Arial, sans-serif" font-size="28" fill="#6b7280">Replace with your ice-cream image</text>
+  <text x="420" y="425" font-family="Poppins, Arial, sans-serif" font-size="26" font-weight="700" fill="#c81e1e">Varieties • Shakes • Falooda</text>
+</svg>

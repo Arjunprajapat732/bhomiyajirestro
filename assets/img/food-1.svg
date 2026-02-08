@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Food placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7ed"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c81e1e"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="220" cy="220" r="180" fill="#f59e0b" opacity=".16"/>
+  <circle cx="980" cy="240" r="220" fill="#c81e1e" opacity=".10"/>
+  <circle cx="780" cy="660" r="260" fill="#f59e0b" opacity=".12"/>
+  <rect x="120" y="160" width="960" height="520" rx="42" fill="#fff" stroke="#e5e7eb"/>
+  <rect x="170" y="210" width="180" height="180" rx="36" fill="url(#accent)"/>
+  <path d="M240 330c70-30 70-120 0-150-70 30-70 120 0 150z" fill="#fff" opacity=".9"/>
+  <text x="380" y="295" font-family="Poppins, Arial, sans-serif" font-size="54" font-weight="800" fill="#111827">Food Photo</text>
+  <text x="380" y="355" font-family="Poppins, Arial, sans-serif" font-size="28" fill="#6b7280">Replace with your dish image</text>
+  <text x="380" y="425" font-family="Poppins, Arial, sans-serif" font-size="26" font-weight="700" fill="#c81e1e">North Indian • Chinese</text>
+</svg>

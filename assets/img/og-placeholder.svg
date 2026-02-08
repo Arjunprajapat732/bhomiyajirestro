@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Bhomiyaji preview image">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff7ed"/>
+      <stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c81e1e"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="190" cy="140" r="140" fill="#f59e0b" opacity=".18"/>
+  <circle cx="1040" cy="140" r="170" fill="#c81e1e" opacity=".14"/>
+  <circle cx="950" cy="540" r="210" fill="#f59e0b" opacity=".12"/>
+  <rect x="70" y="120" width="1060" height="390" rx="36" fill="#fff" stroke="#e5e7eb"/>
+  <rect x="110" y="160" width="84" height="84" rx="28" fill="url(#accent)"/>
+  <text x="152" y="212" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="44" font-weight="800" fill="#fff">B</text>
+  <text x="220" y="205" font-family="Poppins, Arial, sans-serif" font-size="56" font-weight="800" fill="#111827">
+    Bhomiyaji Icecream Parlour &amp; Restaurant
+  </text>
+  <text x="220" y="260" font-family="Noto Sans Devanagari, Arial, sans-serif" font-size="34" font-weight="700" fill="#374151">
+    भोमियाजी आइसक्रीम पार्लर एंड रेस्टोरेंट
+  </text>
+  <text x="220" y="325" font-family="Poppins, Arial, sans-serif" font-size="30" font-weight="600" fill="#c81e1e">
+    Taste That Feels Like Home
+  </text>
+  <text x="220" y="380" font-family="Poppins, Arial, sans-serif" font-size="22" fill="#6b7280">
+    Chinese • North Indian • South Indian • Ice cream varieties • Jodhpur
+  </text>
+  <rect x="220" y="410" width="235" height="54" rx="18" fill="#c81e1e"/>
+  <text x="338" y="445" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="20" font-weight="800" fill="#fff">
+    Call Now
+  </text>
+  <rect x="470" y="410" width="270" height="54" rx="18" fill="#fff" stroke="#f2c44d"/>
+  <text x="605" y="445" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-size="20" font-weight="800" fill="#c81e1e">
+    WhatsApp Order
+  </text>
+</svg>
